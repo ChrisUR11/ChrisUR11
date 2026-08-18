@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ChrisUR11">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=22&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Christofer+from+Costa+Rica+%F0%9F%8C%8E;Business+Informatics+Undergraduate+%40+UCR+;Passionate+about+Data+Analytics%2C+Databases+%26+Software+Dev+;Bridging+Technology+and+Business+Decisions+%;Welcome+to+My+Github!+;">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=22&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Christofer+from+Costa+Rica+%F0%9F%8C%8E;Business+Informatics+Undergraduate+%40+UCR+👨‍🎓;Passionate+about+Data+Analytics%2C+Databases+%26+Software+Dev+👨‍💻;Bridging+Technology+and+Business+Decisions+🚀;Welcome+to+My+Github!+☕;">
   </a>
 </p>
 
@@ -12,16 +12,16 @@
 
 <div><img align="right" alt="GIF" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/cartoon.webp" width="300" height="auto" /></div>
 
-- Hi everyone, I'm Christofer, currently based in Costa Rica.
-- Advanced Business Informatics student at Universidad de Costa Rica (UCR).
-- Focused on **Data Analytics, Systems Analysis, and Software Development**.
-- Passionate about using tech (SQL, Python, Power BI) to solve real business problems.
-- Currently working on my Performance Analytics Job Simulation.
-- Let's connect! Always open to internships and tech consulting opportunities.
+- 🌎 Hi everyone, I'm Christofer, currently based in Costa Rica.
+- 👨‍🎓 Advanced Business Informatics student at Universidad de Costa Rica (UCR).
+- 👨‍💻 Focused on **Data Analytics, Systems Analysis, and Software Development**.
+- 🚀 Passionate about using tech (SQL, Python, Power BI) to solve real business problems.
+- 🎯 Currently working on my Performance Analytics Job Simulation.
+- 🤝 Let's connect! Always open to internships and tech consulting opportunities.
 
 ### Connect with me 💻
 - <a href="https://www.linkedin.com/in/christofer-ulloa"><img height="22" width="22" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>：Let's connect on **LinkedIn** 🌐
-- <a href="ulloarodriguezchris@gmail.com"><img height="22" width="22" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/favicon.ico"></a>：Drop me an **Email** ✉️
+- <img height="22" width="22" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/favicon.ico">：Drop me an **Email** at <code>ulloarodriguezchris@gmail.com</code> ✉️
 
 ### Tech Stack 🛠️
 ![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
