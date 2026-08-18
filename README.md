@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="https://github.com/ChrisUR11">
-    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=22&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Christofer+from+Costa+Rica+%F0%9F%8C%8E;Business+Informatics+Undergraduate+%40+UCR+👨‍🎓;Passionate+about+Data+Analytics%2C+Databases+%26+Software+Dev+👨‍💻;Bridging+Technology+and+Business+Decisions+%🚀;Welcome+to+My+Github!+☕;">
+    <img src="https://readme-typing-svg.herokuapp.com?font=Futura&color=cyan&size=22&center=true&vCenter=true&width=1100&height=40&lines=Hello%2C+I%27m+Christofer+from+Costa+Rica+%F0%9F%8C%8E;Business+Informatics+Undergraduate+%40+UCR+;Passionate+about+Data+Analytics%2C+Databases+%26+Software+Dev+;Bridging+Technology+and+Business+Decisions+%;Welcome+to+My+Github!+;">
   </a>
 </p>
 
