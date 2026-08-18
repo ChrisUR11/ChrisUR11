@@ -12,12 +12,12 @@
 
 <div><img align="right" alt="GIF" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/cartoon.webp" width="300" height="auto" /></div>
 
-- 🌎 Hi everyone, I'm Christofer, currently based in Costa Rica.
-- 👨‍🎓 Advanced Business Informatics student at Universidad de Costa Rica (UCR).
-- 👨‍💻 Focused on **Data Analytics, Systems Analysis, and Software Development**.
-- 🚀 Passionate about using tech (SQL, Python, Power BI) to solve real business problems.
-- 🎯 Currently working on my Performance Analytics Job Simulation.
-- 🤝 Let's connect! Always open to internships and tech consulting opportunities.
+- Hi everyone, I'm Christofer, currently based in Costa Rica.
+- Advanced Business Informatics student at Universidad de Costa Rica (UCR).
+- Focused on **Data Analytics, Systems Analysis, and Software Development**.
+- Passionate about using tech (SQL, Python, Power BI) to solve real business problems.
+- Currently working on my Performance Analytics Job Simulation.
+- Let's connect! Always open to internships and tech consulting opportunities.
 
 ### Connect with me 💻
 - <a href="https://www.linkedin.com/in/christofer-ulloa"><img height="22" width="22" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>：Let's connect on **LinkedIn** 🌐
