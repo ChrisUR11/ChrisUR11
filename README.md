@@ -21,7 +21,7 @@
 
 ### Connect with me 💻
 - <a href="https://www.linkedin.com/in/christofer-ulloa"><img height="22" width="22" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg"></a>：Let's connect on **LinkedIn** 🌐
-- <a href="mailto:tu-correo@gmail.com"><img height="22" width="22" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/favicon.ico"></a>：Drop me an **Email** ✉️
+- <a href="ulloarodriguezchris@gmail.com"><img height="22" width="22" src="https://github.com/Aurorp1g/Aurorp1g/raw/main/favicon.ico"></a>：Drop me an **Email** ✉️
 
 ### Tech Stack 🛠️
 ![Python](https://img.shields.io/badge/-Python-%23fcc624?style=flat&logo=Python)
